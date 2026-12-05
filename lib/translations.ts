@@ -39,7 +39,7 @@ type Dict = {
 
 export const translations: Record<Lang, Dict> = {
   es: {
-    nav: { badge: "Beta · v0.49" },
+    nav: { badge: "Beta · v0.51" },
     hero: {
       titleLine1: "Entrena con tus amigos,",
       titleLine2: "compite contra ti mismo.",
@@ -88,7 +88,7 @@ export const translations: Record<Lang, Dict> = {
         {
           icon: "🔥",
           title: "La antorcha",
-          desc: "Una racha de todo el equipo que sigue encendida mientras cada quien entrene en la semana. Si alguien falta, se apaga.",
+          desc: "Una racha de todo el equipo que sigue encendida mientras cada quien entrene en la semana. Si alguien está en pausa justificada (lesión, enfermedad o viaje), no la apaga.",
         },
         {
           icon: "🤝",
@@ -108,12 +108,12 @@ export const translations: Record<Lang, Dict> = {
         {
           icon: "🧠",
           title: "Kronno, coach basado en estudios",
-          desc: "Revisa tu rutina, tus series, tu semana y tu sueño, y cada consejo trae su estudio (53 fuentes). Sin estudio, no hay consejo.",
+          desc: "Revisa tu rutina, tus series, tu semana y tu sueño, y cada consejo trae su estudio (60 fuentes). Sin estudio, no hay consejo.",
         },
         {
           icon: "🌙",
-          title: "Día ligero y descarga",
-          desc: "¿Cansado? Elige un día ligero y Kronno te baja el peso y las series. Cuenta como día entrenado, pero no frena tu progresión.",
+          title: "Día ligero, descarga y pausa",
+          desc: "¿Cansado o con una lesión o viaje? Elige un día ligero (baja peso y series) o activa una pausa justificada para proteger tu racha y la antorcha.",
         },
         {
           icon: "🎯",
@@ -122,13 +122,13 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🎙️",
-          title: "Dicta tu serie",
-          desc: "Di “20 kilos 12 repeticiones” y la serie se escribe sola, también reservas y ayuda.",
+          title: "Dicta tu serie y anota detalles",
+          desc: "Di “20 kilos 12 repeticiones” y la serie se escribe sola; además puedes guardar notas privadas en cada serie para tu historial y CSV.",
         },
         {
           icon: "🫀",
           title: "Mapa muscular y sueño",
-          desc: "Tu semana pintada en el cuerpo según las series de cada músculo, y un registro del sueño con su efecto en el entreno.",
+          desc: "Tu semana pintada en el cuerpo al ir cerrando ejercicios, y un registro del sueño que mira cuánto y también cuándo duermes.",
         },
         {
           icon: "📴",
@@ -179,7 +179,7 @@ export const translations: Record<Lang, Dict> = {
     },
   },
   en: {
-    nav: { badge: "Beta · v0.49" },
+    nav: { badge: "Beta · v0.51" },
     hero: {
       titleLine1: "Train with your friends,",
       titleLine2: "compete against yourself.",
@@ -227,7 +227,7 @@ export const translations: Record<Lang, Dict> = {
         {
           icon: "🔥",
           title: "The torch",
-          desc: "A team-wide streak that stays lit as long as everyone trains during the week. If someone misses, it goes out.",
+          desc: "A team-wide streak that stays lit as long as everyone trains during the week. An excused pause (injury, illness or travel) keeps it safe.",
         },
         {
           icon: "🤝",
@@ -247,12 +247,12 @@ export const translations: Record<Lang, Dict> = {
         {
           icon: "🧠",
           title: "Kronno, a research-based coach",
-          desc: "Reviews your routine, your sets, your week and your sleep, and every tip comes with its study (53 sources). No study, no tip.",
+          desc: "Reviews your routine, your sets, your week and your sleep, and every tip comes with its study (60 sources). No study, no tip.",
         },
         {
           icon: "🌙",
-          title: "Light day and deload",
-          desc: "Tired? Pick a light day and Kronno lowers the weight and the sets. It counts as a training day, but doesn't hold back your progression.",
+          title: "Light day, deload and pause",
+          desc: "Tired, injured or traveling? Pick a light day (lower weight and sets) or start an excused pause to protect your streak and the torch.",
         },
         {
           icon: "🎯",
@@ -261,13 +261,13 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🎙️",
-          title: "Dictate your set",
-          desc: "Say “20 kilos 12 reps” and the set fills itself in, including reps in reserve and assisted reps.",
+          title: "Dictate your set and add notes",
+          desc: "Say “20 kilos 12 reps” and the set fills itself in, plus optional private notes per set saved to your history and CSV.",
         },
         {
           icon: "🫀",
           title: "Muscle map and sleep",
-          desc: "Your week painted on the body by sets per muscle, plus a sleep log with its effect on training.",
+          desc: "Your week painted on the body live as you finish each exercise, plus a sleep log that checks both how long and when you sleep.",
         },
         {
           icon: "📴",
