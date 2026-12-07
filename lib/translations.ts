@@ -39,7 +39,7 @@ type Dict = {
 
 export const translations: Record<Lang, Dict> = {
   es: {
-    nav: { badge: "Beta · v0.51" },
+    nav: { badge: "Beta · v0.52" },
     hero: {
       titleLine1: "Entrena con tus amigos,",
       titleLine2: "compite contra ti mismo.",
@@ -179,7 +179,7 @@ export const translations: Record<Lang, Dict> = {
     },
   },
   en: {
-    nav: { badge: "Beta · v0.51" },
+    nav: { badge: "Beta · v0.52" },
     hero: {
       titleLine1: "Train with your friends,",
       titleLine2: "compete against yourself.",
