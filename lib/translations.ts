@@ -88,7 +88,7 @@ export const translations: Record<Lang, Dict> = {
         {
           icon: "🏛️",
           title: "Comunidad y Ranking verificable",
-          desc: "Salas por gimnasio, torneo y global: comparte rutinas importables en un toque, fotos ampliables con corazones y compite por músculo/ejercicio con vídeos cortos y código anti-trampa.",
+          desc: "Salas por gimnasio, torneo y global con fotos con zoom, ❤️ y rutinas en un toque. Ranking con buscador de ejercicios, vídeo integrado y aprobación en dos niveles (Gym y Global).",
         },
         {
           icon: "🏠",
@@ -107,8 +107,8 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🧠",
-          title: "Kronno, coach basado en estudios",
-          desc: "Revisa tu rutina, tus series, tu semana y tu sueño, y cada consejo trae su estudio (60 fuentes). Sin estudio, no hay consejo.",
+          title: "Kronno y su campana de avisos",
+          desc: "Todas las sugerencias (rutina, sueño, series y semana) llegan a una campana con contador de no leídas (marcas como leída y sale de ahí), con 60 estudios citados sin saturar las pantallas.",
         },
         {
           icon: "🌙",
@@ -147,7 +147,7 @@ export const translations: Record<Lang, Dict> = {
           points: [
             "SQLite con una cola de sincronización en la misma transacción",
             "Motor de progresión en Dart puro, cubierto con pruebas",
-            "Notificaciones, widget de Android y tareas en segundo plano",
+            "Notificaciones, widget de Android, video_player y caché rápida",
           ],
         },
         {
@@ -165,7 +165,7 @@ export const translations: Record<Lang, Dict> = {
           points: [
             "Node.js, TypeScript y Express con cuentas JWT",
             "Socket.IO para en vivo; subida validada de fotos/vídeos",
-            "PostgreSQL y panel admin /panel para verificar marcas",
+            "PostgreSQL y verificación doble (Gym en app + Global en /panel)",
           ],
         },
       ],
@@ -227,7 +227,7 @@ export const translations: Record<Lang, Dict> = {
         {
           icon: "🏛️",
           title: "Community & Video Rankings",
-          desc: "Public channels by gym, tournament and global: share 1-tap importable routines, zoomable photos with likes, and compete per muscle and exercise using short videos with anti-cheat codes.",
+          desc: "Public channels by gym, tournament and global with zoomable photos, likes and 1-tap routines. Quick exercise search, in-app video playback, and dual-tier approval (Gym + Global).",
         },
         {
           icon: "🏠",
@@ -246,8 +246,8 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🧠",
-          title: "Kronno, a research-based coach",
-          desc: "Reviews your routine, your sets, your week and your sleep, and every tip comes with its study (60 sources). No study, no tip.",
+          title: "Kronno & Notification Bell",
+          desc: "All coaching insights (routine, sleep, sets and weekly review) collect in a bell inbox with an unread counter and undo support, backed by 60 cited studies without cluttering screens.",
         },
         {
           icon: "🌙",
@@ -286,7 +286,7 @@ export const translations: Record<Lang, Dict> = {
           points: [
             "SQLite with a sync queue written in the same transaction",
             "Progression engine in pure Dart, covered by tests",
-            "Notifications, an Android widget and background tasks",
+            "Notifications, Android widget, in-app video player & memory cache",
           ],
         },
         {
@@ -304,7 +304,7 @@ export const translations: Record<Lang, Dict> = {
           points: [
             "Node.js, TypeScript and Express with JWT accounts",
             "Socket.IO for live sessions; magic-byte media uploads",
-            "PostgreSQL plus /panel admin verification queue",
+            "PostgreSQL plus dual-tier verification (Gym in app + Global in /panel)",
           ],
         },
       ],
