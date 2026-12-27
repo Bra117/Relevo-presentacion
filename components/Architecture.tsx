@@ -3,14 +3,21 @@
 import Reveal from "./Reveal";
 import { useT } from "@/lib/LanguageContext";
 
-export default function Architecture() {
+type ArchBlock = { title: string; desc: string; points: string[] };
+
+export default function Architecture({
+  data,
+}: {
+  data?: { title: string; sub: string; blocks: ArchBlock[] };
+}) {
   const t = useT();
+  const arch = data ?? t.arch;
   return (
     <>
-      <h2 className="section-title">{t.arch.title}</h2>
-      <p className="section-sub">{t.arch.sub}</p>
+      <h2 className="section-title">{arch.title}</h2>
+      <p className="section-sub">{arch.sub}</p>
       <div className="arch">
-        {t.arch.blocks.map((b, i) => (
+        {arch.blocks.map((b, i) => (
           <Reveal key={b.title} delay={i * 0.05}>
             <div className="feat">
               <h3>{b.title}</h3>

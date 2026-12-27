@@ -1,4 +1,4 @@
-const TECHS = [
+const DEFAULT_TECHS = [
   "Flutter",
   "Dart",
   "SQLite (sqflite)",
@@ -15,10 +15,10 @@ const TECHS = [
   "PostgreSQL",
 ];
 
-export default function TechStack() {
+export default function TechStack({ techs = DEFAULT_TECHS }: { techs?: string[] }) {
   return (
     <div className="stack">
-      {TECHS.map((t) => (
+      {techs.map((t) => (
         <span key={t}>{t}</span>
       ))}
     </div>

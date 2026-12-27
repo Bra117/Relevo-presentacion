@@ -1,17 +1,30 @@
 "use client";
 
+import Link from "next/link";
 import { useT } from "@/lib/LanguageContext";
 
-export default function Header() {
+type HeaderProps = {
+  brandName?: string;
+  logoSrc?: string;
+  badge?: string;
+  href?: string;
+};
+
+export default function Header({
+  brandName = "Relevo Gym",
+  logoSrc = "/logo-gym.png",
+  badge,
+  href = "/",
+}: HeaderProps) {
   const t = useT();
   return (
     <header className="nav">
-      <div className="brand">
+      <Link className="brand" href={href} style={{ textDecoration: "none" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/icon.png" alt="Relevo Gym" />
-        Relevo Gym
-      </div>
-      <span className="badge">{t.nav.badge}</span>
+        <img src={logoSrc} alt={brandName} />
+        {brandName}
+      </Link>
+      <span className="badge">{badge ?? t.nav.badge}</span>
     </header>
   );
 }

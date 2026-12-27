@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import PlayStoreSoon from "./PlayStoreSoon";
 import { useLanguage, useT } from "@/lib/LanguageContext";
 
@@ -10,7 +11,7 @@ export default function Hero() {
   return (
     <section className="hero">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="icon" src="/icon.png" alt="Relevo icon" />
+      <img className="icon" src="/logo-gym.png" alt="Relevo Gym" />
       <h1>
         {t.hero.titleLine1}
         <br />
@@ -45,17 +46,15 @@ export default function Hero() {
         <a className="try-web-btn" href="https://webtrader.trade/relevo/" target="_blank" rel="noopener">
           {t.hero.webPageBtn}
         </a>
-        <a
+        <Link
           className="try-web-btn"
-          href="https://webtrader.trade/relevo/nutricion/"
-          target="_blank"
-          rel="noopener"
+          href="/nutricion/"
           style={{ borderColor: "rgba(47, 212, 107, 0.45)", color: "#2fd46b" }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/nutricion-icon.png" alt="" width={18} height={18} style={{ borderRadius: 5 }} />
+          <img src="/logo-nutricion.png" alt="" width={18} height={18} style={{ borderRadius: 5 }} />
           {t.hero.nutricionBtn}
-        </a>
+        </Link>
       </div>
     </section>
   );

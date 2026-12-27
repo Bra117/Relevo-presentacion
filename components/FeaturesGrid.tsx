@@ -4,14 +4,21 @@ import Reveal from "./Reveal";
 import TiltCard from "./TiltCard";
 import { useT } from "@/lib/LanguageContext";
 
-export default function FeaturesGrid() {
+type Feature = { icon: string; title: string; desc: string };
+
+export default function FeaturesGrid({
+  data,
+}: {
+  data?: { title: string; sub: string; items: Feature[] };
+}) {
   const t = useT();
+  const features = data ?? t.features;
   return (
     <>
-      <h2 className="section-title">{t.features.title}</h2>
-      <p className="section-sub">{t.features.sub}</p>
+      <h2 className="section-title">{features.title}</h2>
+      <p className="section-sub">{features.sub}</p>
       <div className="grid">
-        {t.features.items.map((f) => (
+        {features.items.map((f) => (
           <Reveal key={f.title}>
             <TiltCard className="feat" maxTilt={6} lift={-2}>
               <div className="icn">{f.icon}</div>

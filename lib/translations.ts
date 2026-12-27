@@ -36,6 +36,40 @@ type Dict = {
   arch: { title: string; sub: string; blocks: ArchBlock[] };
   stack: { title: string };
   footer: { credit: string; copyright: string; linkedin: string; code: string };
+  nutricion: {
+    nav: { badge: string };
+    hero: {
+      titleLine1: string;
+      titleLine2: string;
+      lead: string;
+      pills: string[];
+      downloadBtn: string;
+      downloadTitle: string;
+      webPageBtn: string;
+      gymBtn: string;
+    };
+    shots: { caption: string; items: string[] };
+    demo: {
+      title: string;
+      subtitle: string;
+      weightLabel: string;
+      goalLabel: string;
+      sessionLabel: string;
+      goals: { perder: string; mantener: string; ganar: string };
+      sessions: { descanso: string; casa: string; gym: string };
+      resultLabel: string;
+      kcal: string;
+      prot: string;
+      carbs: string;
+      fats: string;
+      summaryGym: (kcal: number, carbs: number) => string;
+      summaryCasa: (kcal: number, carbs: number) => string;
+      summaryRest: string;
+      note: string;
+    };
+    features: { title: string; sub: string; items: Feature[] };
+    arch: { title: string; sub: string; blocks: ArchBlock[] };
+  };
 };
 
 export const translations: Record<Lang, Dict> = {
@@ -57,7 +91,7 @@ export const translations: Record<Lang, Dict> = {
       nutricionBtn: "🥗 Relevo Nutrición",
     },
     shots: {
-      caption: "Capturas reales de la app, generadas en un test de Flutter.",
+      caption: "Capturas reales de Relevo Gym, generadas en un test de Flutter.",
       items: [
         "Hoy",
         "Serie de tanteo",
@@ -67,9 +101,10 @@ export const translations: Record<Lang, Dict> = {
         "Liga",
         "Progreso y tu año",
         "Los músculos",
-        "Nutrición · Hoy",
-        "Nutrición · Alimentos",
-        "Nutrición · Kronno",
+        "Campana Kronno",
+        "Modo En casa",
+        "Comunidad · Salas",
+        "Comunidad · Ranking",
       ],
     },
     demo: {
@@ -201,6 +236,127 @@ export const translations: Record<Lang, Dict> = {
       linkedin: "LinkedIn",
       code: "🐙 Ver README en GitHub →",
     },
+    nutricion: {
+      nav: { badge: "Nuevo · v1.1.1" },
+      hero: {
+        titleLine1: "Come según entrenas,",
+        titleLine2: "sin adivinar tus macros.",
+        lead: "Compañera nutricional offline-first conectada a tu cuenta de Relevo Gym: ajusta calorías y carbohidratos según tu sesión y descanso, con calculadora metabólica (Mifflin-St Jeor), 41+ alimentos Latam/USDA (INN/INCAP) y menús de Kronno.",
+        pills: ["🥗 41+ Alimentos", "⚖️ Mifflin-St Jeor", "💧 Agua 7 días", "🍱 Combos rápidos", "🧠 Menú Kronno", "🎟️ Pase único"],
+        downloadBtn: "📲 Descargar Relevo Nutrición",
+        downloadTitle: "Descarga directa (APK v1.1.1) mientras llega a la Play Store",
+        webPageBtn: "🌐 Web de usuarios",
+        gymBtn: "🏋️ Stack Relevo Gym",
+      },
+      shots: {
+        caption: "Capturas reales de Relevo Nutrición, generadas en un test de Flutter.",
+        items: ["Hoy · Macros y agua", "Catálogo Latam / USDA", "Kronno · Ideas y entreno"],
+      },
+      demo: {
+        title: "Prueba el motor nutricional",
+        subtitle: "Mifflin-St Jeor + ajuste en vivo desde Relevo Gym",
+        weightLabel: "Tu peso corporal",
+        goalLabel: "Objetivo",
+        sessionLabel: "Entreno detectado hoy",
+        goals: { perder: "Definición", mantener: "Mantener", ganar: "Volumen" },
+        sessions: { descanso: "Descanso", casa: "En casa", gym: "Gym (6+ series)" },
+        resultLabel: "Meta calculada para hoy",
+        kcal: "Calorías",
+        prot: "Proteína",
+        carbs: "Carbohidratos",
+        fats: "Grasas",
+        summaryGym: (kcal, carbs) =>
+          `Relevo Gym detectó una sesión intensa (6+ series): Kronno suma +${kcal} kcal (+${carbs} g de carbohidratos) para sostener recuperación y rendimiento.`,
+        summaryCasa: (kcal, carbs) =>
+          `Relevo Gym detectó entreno En casa: suma +${kcal} kcal (+${carbs} g de carbohidratos) sobre tu meta base sin descuidar proteína.`,
+        summaryRest: "Día de descanso o pausa justificada: mantiene tu meta base exacta de proteína, grasas y carbohidratos.",
+        note: "Fórmula idéntica a calcularMetaSugerida + calcularMetaDelDia en app/nutricion (Mifflin-St Jeor + ISSN 1.8–2.1 g/kg).",
+      },
+      features: {
+        title: "Qué incluye Relevo Nutrición",
+        sub: "Diseñada para complementar cada entrenamiento en Relevo Gym con datos reales y cero fricción.",
+        items: [
+          {
+            icon: "🎯",
+            title: "Calculadora de metas (Mifflin-St Jeor)",
+            desc: "Estima tu TMB, calorías según objetivo (definición, mantenimiento o volumen) y proteína óptima entre 1.8 y 2.1 g/kg (ISSN / Morton et al.).",
+          },
+          {
+            icon: "🥑",
+            title: "41+ alimentos Latam y USDA",
+            desc: "Catálogo curado con referencias USDA FoodData Central e INN Venezuela / INCAP LATINFOODS (arepa, caraotas, plátano, aguacate, carnes, huevos) más alimentos propios.",
+          },
+          {
+            icon: "⚖️",
+            title: "Porciones 0.5×–3× y combos",
+            desc: "Ajusta la porción antes de registrar y guarda tus desayunos, almuerzos o meriendas frecuentes como combos de 1 toque.",
+          },
+          {
+            icon: "💧",
+            title: "Hidratación e historial semanal",
+            desc: "Contador rápido de vasos de agua (+250 ml / +500 ml) y comparativa de los últimos 7 días entre calorías consumidas, meta y cumplimiento.",
+          },
+          {
+            icon: "🧠",
+            title: "Kronno conectado a tu entreno",
+            desc: "Lee si hoy entrenaste en el gym (+140 a +220 kcal), En casa (+100 kcal) o pausaste en Relevo Gym, y sugiere platos que cuadran con los gramos que te faltan.",
+          },
+          {
+            icon: "📚",
+            title: "Fuentes científicas transparentes",
+            desc: "Cada fórmula y tabla muestra dentro de la app sus referencias oficiales (USDA, INN/INCAP, Mifflin-St Jeor 1990 y ISSN).",
+          },
+          {
+            icon: "🎟️",
+            title: "AdMob y Pase único sin anuncios",
+            desc: "Comparte cuenta con Relevo Gym: si ya activaste el Pase sin anuncios o desbloqueaste 24 h por vídeo, aplica también en Nutrición.",
+          },
+          {
+            icon: "🔗",
+            title: "Puente API /api/ecosistema/*",
+            desc: "Un mismo usuario JWT sincroniza perfil nutricional, registros del día y licencia entre ambas aplicaciones.",
+          },
+          {
+            icon: "📴",
+            title: "Offline-first en el teléfono",
+            desc: "Metas, combos, agua y comidas propias se guardan localmente primero y se respaldan en la nube al tener red.",
+          },
+        ],
+      },
+      arch: {
+        title: "Cómo está hecha",
+        sub: "Cliente Flutter independiente conectado al mismo backend Node.js/TypeScript y PostgreSQL de Relevo.",
+        blocks: [
+          {
+            title: "App Flutter propia",
+            desc: "Mismo lenguaje visual oscuro/esmeralda (#2FD46B) con persistencia local inmediata.",
+            points: [
+              "Caché local de meta, combos, agua y platos propios",
+              "Motor Kronno Nutrición y calculadora cubiertos con tests",
+              "Anillo calórico y gráficas por comida (desayuno, almuerzo, cena, snack)",
+            ],
+          },
+          {
+            title: "Fuentes y rigor nutricional",
+            desc: "Valores normalizados por 100 g o porción estándar documentada.",
+            points: [
+              "USDA FoodData Central + tablas INN Venezuela / INCAP",
+              "Ecuación Mifflin-St Jeor (1990) + rango proteico ISSN (2018)",
+              "Hoja dedicada de fuentes verificables dentro de la app",
+            ],
+          },
+          {
+            title: "Backend compartido",
+            desc: "Mismo servidor, base de datos y autenticación que Relevo Gym.",
+            points: [
+              "Cuenta JWT única entre Relevo Gym y Relevo Nutrición",
+              "Endpoints /api/ecosistema/nutricion y sincronización diaria",
+              "Control centralizado de Pase sin anuncios y banner AdMob",
+            ],
+          },
+        ],
+      },
+    },
   },
   en: {
     nav: { badge: "Beta · v0.58.6" },
@@ -220,7 +376,7 @@ export const translations: Record<Lang, Dict> = {
       nutricionBtn: "🥗 Relevo Nutrición",
     },
     shots: {
-      caption: "Real screenshots of the app, generated in a Flutter test.",
+      caption: "Real screenshots of Relevo Gym, generated in a Flutter test.",
       items: [
         "Today",
         "Test set",
@@ -230,9 +386,10 @@ export const translations: Record<Lang, Dict> = {
         "League",
         "Progress and your year",
         "The muscles",
-        "Nutrition · Today",
-        "Nutrition · Foods",
-        "Nutrition · Kronno",
+        "Kronno Bell",
+        "Home mode",
+        "Community · Channels",
+        "Community · Rankings",
       ],
     },
     demo: {
@@ -362,6 +519,127 @@ export const translations: Record<Lang, Dict> = {
       copyright: "© 2026 Airan Bracamonte. Relevo™ — All rights reserved.",
       linkedin: "LinkedIn",
       code: "🐙 View README on GitHub →",
+    },
+    nutricion: {
+      nav: { badge: "New · v1.1.1" },
+      hero: {
+        titleLine1: "Eat for how you train,",
+        titleLine2: "no macro guesswork.",
+        lead: "Offline-first nutrition companion connected to your Relevo Gym account: adapts calories and carbs to your session & rest, featuring a Mifflin-St Jeor calculator, 41+ Latam/USDA foods (INN/INCAP) and Kronno meal ideas.",
+        pills: ["🥗 41+ Foods", "⚖️ Mifflin-St Jeor", "💧 7-Day Hydration", "🍱 Saved Combos", "🧠 Kronno Menu", "🎟️ Unified Pass"],
+        downloadBtn: "📲 Download Relevo Nutrición",
+        downloadTitle: "Direct APK download (v1.1.1) before Google Play release",
+        webPageBtn: "🌐 User Landing Page",
+        gymBtn: "🏋️ Relevo Gym Stack",
+      },
+      shots: {
+        caption: "Real screenshots of Relevo Nutrición, generated in a Flutter test.",
+        items: ["Today · Macros & water", "Latam / USDA catalog", "Kronno · Ideas & workout"],
+      },
+      demo: {
+        title: "Try the nutrition engine",
+        subtitle: "Mifflin-St Jeor + live Relevo Gym adjustment",
+        weightLabel: "Body weight",
+        goalLabel: "Goal",
+        sessionLabel: "Workout detected today",
+        goals: { perder: "Cut", mantener: "Maintain", ganar: "Bulk" },
+        sessions: { descanso: "Rest day", casa: "Home workout", gym: "Gym (6+ sets)" },
+        resultLabel: "Daily target",
+        kcal: "Calories",
+        prot: "Protein",
+        carbs: "Carbs",
+        fats: "Fats",
+        summaryGym: (kcal, carbs) =>
+          `Relevo Gym detected an intense gym session (6+ sets): Kronno adds +${kcal} kcal (+${carbs} g carbs) for recovery and performance.`,
+        summaryCasa: (kcal, carbs) =>
+          `Relevo Gym detected a Home workout: adds +${kcal} kcal (+${carbs} g carbs) over your baseline target.`,
+        summaryRest: "Rest day or excused pause: keeps your exact baseline calories, protein, carbs and fats.",
+        note: "Same math as calcularMetaSugerida + calcularMetaDelDia in app/nutricion (Mifflin-St Jeor + ISSN 1.8–2.1 g/kg).",
+      },
+      features: {
+        title: "What's inside Relevo Nutrición",
+        sub: "Built to pair seamlessly with every training block in Relevo Gym.",
+        items: [
+          {
+            icon: "🎯",
+            title: "Goal Calculator (Mifflin-St Jeor)",
+            desc: "Estimates BMR, daily calories by goal (cut, maintain or bulk) and optimal protein at 1.8–2.1 g/kg (ISSN / Morton et al.).",
+          },
+          {
+            icon: "🥑",
+            title: "41+ Latam & USDA Foods",
+            desc: "Curated database citing USDA FoodData Central and INN Venezuela / INCAP LATINFOODS, plus unlimited custom foods.",
+          },
+          {
+            icon: "⚖️",
+            title: "0.5×–3× Portions & Combos",
+            desc: "Scale serving sizes before logging and save recurring meals as 1-tap combos.",
+          },
+          {
+            icon: "💧",
+            title: "Hydration & 7-Day History",
+            desc: "Quick water logging (+250 ml / +500 ml) and a 7-day compliance view comparing intake against daily targets.",
+          },
+          {
+            icon: "🧠",
+            title: "Workout-Synced Kronno",
+            desc: "Reads gym (+140 to +220 kcal), Home (+100 kcal) or pause status from Relevo Gym and suggests dishes matching remaining macros.",
+          },
+          {
+            icon: "📚",
+            title: "Transparent Scientific Sources",
+            desc: "Every equation and food group cites its official reference inside the app (USDA, INN/INCAP, Mifflin-St Jeor 1990, ISSN).",
+          },
+          {
+            icon: "🎟️",
+            title: "AdMob & Unified Ad-Free Pass",
+            desc: "Shares your Relevo account: one ad-free pass or 24h rewarded unlock removes banners across both apps.",
+          },
+          {
+            icon: "🔗",
+            title: "API Bridge /api/ecosistema/*",
+            desc: "Single JWT account syncs targets, daily logs and pass state between training and nutrition.",
+          },
+          {
+            icon: "📴",
+            title: "Offline-First Storage",
+            desc: "Goals, combos, water and custom foods persist locally first and sync seamlessly when online.",
+          },
+        ],
+      },
+      arch: {
+        title: "How it's built",
+        sub: "Dedicated Flutter client backed by the shared Relevo Node.js/TypeScript and PostgreSQL API.",
+        blocks: [
+          {
+            title: "Dedicated Flutter Client",
+            desc: "Dark emerald UI (#2FD46B) with instant local-first persistence.",
+            points: [
+              "Local storage for targets, combos, water and custom foods",
+              "Kronno Nutrition engine and goal math verified with unit tests",
+              "Caloric ring, category filters and meal breakdown UI",
+            ],
+          },
+          {
+            title: "Nutritional Rigor & Sources",
+            desc: "Standardized values per 100 g or documented serving.",
+            points: [
+              "USDA FoodData Central + INN Venezuela / INCAP tables",
+              "Mifflin-St Jeor (1990) equation + ISSN protein range (2018)",
+              "In-app verifiable sources sheet",
+            ],
+          },
+          {
+            title: "Shared Backend",
+            desc: "One server, database and auth layer powering both apps.",
+            points: [
+              "Unified JWT accounts across Relevo Gym and Relevo Nutrición",
+              "Ecosystem bridge endpoints (/api/ecosistema/nutricion)",
+              "Centralized Ad-Free Pass & AdMob banner control",
+            ],
+          },
+        ],
+      },
     },
   },
 };

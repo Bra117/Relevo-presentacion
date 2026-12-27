@@ -12,15 +12,15 @@ export const metadata: Metadata = {
     canonical: "https://relevo.webtrader.trade/",
   },
   icons: {
-    icon: "/icon.png",
-    apple: "/icon.png",
+    icon: "/logo-gym.png",
+    apple: "/logo-gym.png",
   },
   openGraph: {
     type: "website",
     url: "https://relevo.webtrader.trade/",
     title: "Relevo Gym & Nutrición — Fuerza y nutrición conectados",
     description,
-    images: ["https://relevo.webtrader.trade/icon.png"],
+    images: ["https://relevo.webtrader.trade/logo-gym.png"],
     locale: "es_ES",
   },
   twitter: {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "Relevo Gym & Nutrición — Fuerza y nutrición conectados",
     description:
       "Ecosistema de entrenamiento en grupo y diario nutricional conectado con Kronno.",
-    images: ["https://relevo.webtrader.trade/icon.png"],
+    images: ["https://relevo.webtrader.trade/logo-gym.png"],
   },
 };
 
@@ -50,7 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               operatingSystem: "Android",
               description,
               url: "https://relevo.webtrader.trade/",
-              image: "https://relevo.webtrader.trade/icon.png",
+              image: "https://relevo.webtrader.trade/logo-gym.png",
               author: {
                 "@type": "Person",
                 name: "Airan Bracamonte",

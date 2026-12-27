@@ -3,7 +3,7 @@
 import Reveal from "./Reveal";
 import { useT } from "@/lib/LanguageContext";
 
-const FILES = [
+const DEFAULT_FILES = [
   "01-hoy",
   "02-entreno-tanteo",
   "03-resumen-puntos",
@@ -12,28 +12,42 @@ const FILES = [
   "07-liga",
   "04-progreso",
   "13-manual-musculos",
-  "19-nutricion-hoy",
-  "20-nutricion-alimentos",
-  "21-nutricion-kronno",
+  "15-campana-kronno",
+  "16-en-casa",
+  "17-comunidad-salas",
+  "18-comunidad-ranking",
 ];
 
-export default function Screenshots() {
+type ScreenshotsProps = {
+  files?: string[];
+  labels?: string[];
+  caption?: string;
+  columns?: 3 | 6;
+};
+
+export default function Screenshots({
+  files = DEFAULT_FILES,
+  labels,
+  caption,
+  columns = 6,
+}: ScreenshotsProps) {
   const t = useT();
+  const items = labels ?? t.shots.items;
   return (
     <>
-      <div className="shots">
-        {FILES.map((f, i) => (
+      <div className={columns === 3 ? "shots shots-3" : "shots"}>
+        {files.map((f, i) => (
           <Reveal key={f} delay={i * 0.05}>
             <figure>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/capturas/${f}.webp`} alt={t.shots.items[i]} loading="lazy" />
-              <figcaption>{t.shots.items[i]}</figcaption>
+              <img src={`/capturas/${f}.webp`} alt={items[i] ?? f} loading="lazy" />
+              <figcaption>{items[i] ?? f}</figcaption>
             </figure>
           </Reveal>
         ))}
       </div>
       <p className="tool-note" style={{ textAlign: "center" }}>
-        {t.shots.caption}
+        {caption ?? t.shots.caption}
       </p>
     </>
   );
