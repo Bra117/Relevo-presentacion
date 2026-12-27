@@ -161,7 +161,7 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🥗",
-          title: "Relevo Nutrición (v1.1.1)",
+          title: "Relevo Nutrición (v1.2.0)",
           desc: "App hermana conectada a tu cuenta: ajusta calorías según tu entreno y sueño, ofrece calculadora de metas, 41+ alimentos Latam (USDA/INCAP), agua, combos e ideas de menú Kronno.",
         },
         {
@@ -237,14 +237,14 @@ export const translations: Record<Lang, Dict> = {
       code: "🐙 Ver README en GitHub →",
     },
     nutricion: {
-      nav: { badge: "Nuevo · v1.1.1" },
+      nav: { badge: "Nuevo · v1.2.0" },
       hero: {
         titleLine1: "Come según entrenas,",
         titleLine2: "sin adivinar tus macros.",
         lead: "Compañera nutricional offline-first conectada a tu cuenta de Relevo Gym: ajusta calorías y carbohidratos según tu sesión y descanso, con calculadora metabólica (Mifflin-St Jeor), 41+ alimentos Latam/USDA (INN/INCAP) y menús de Kronno.",
         pills: ["🥗 41+ Alimentos", "⚖️ Mifflin-St Jeor", "💧 Agua 7 días", "🍱 Combos rápidos", "🧠 Menú Kronno", "🎟️ Pase único"],
         downloadBtn: "📲 Descargar Relevo Nutrición",
-        downloadTitle: "Descarga directa (APK v1.1.1) mientras llega a la Play Store",
+        downloadTitle: "Descarga directa (APK v1.2.0) mientras llega a la Play Store",
         webPageBtn: "🌐 Web Relevo Alimentación",
         gymBtn: "🏋️ Relevo Gym",
       },
@@ -445,7 +445,7 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🥗",
-          title: "Relevo Nutrición (v1.1.1)",
+          title: "Relevo Nutrición (v1.2.0)",
           desc: "Companion app synced to your account: adjusts calories by workout & sleep, includes macro calculator, 41+ Latam/USDA foods (INCAP/USDA), hydration, combos & Kronno menu ideas.",
         },
         {
@@ -521,14 +521,14 @@ export const translations: Record<Lang, Dict> = {
       code: "🐙 View README on GitHub →",
     },
     nutricion: {
-      nav: { badge: "New · v1.1.1" },
+      nav: { badge: "New · v1.2.0" },
       hero: {
         titleLine1: "Eat for how you train,",
         titleLine2: "no macro guesswork.",
         lead: "Offline-first nutrition companion connected to your Relevo Gym account: adapts calories and carbs to your session & rest, featuring a Mifflin-St Jeor calculator, 41+ Latam/USDA foods (INN/INCAP) and Kronno meal ideas.",
         pills: ["🥗 41+ Foods", "⚖️ Mifflin-St Jeor", "💧 7-Day Hydration", "🍱 Saved Combos", "🧠 Kronno Menu", "🎟️ Unified Pass"],
         downloadBtn: "📲 Download Relevo Nutrición",
-        downloadTitle: "Direct APK download (v1.1.1) before Google Play release",
+        downloadTitle: "Direct APK download (v1.2.0) before Google Play release",
         webPageBtn: "🌐 Relevo Alimentación Site",
         gymBtn: "🏋️ Relevo Gym",
       },
