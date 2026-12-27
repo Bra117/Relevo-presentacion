@@ -245,7 +245,7 @@ export const translations: Record<Lang, Dict> = {
         pills: ["🥗 41+ Alimentos", "⚖️ Mifflin-St Jeor", "💧 Agua 7 días", "🍱 Combos rápidos", "🧠 Menú Kronno", "🎟️ Pase único"],
         downloadBtn: "📲 Descargar Relevo Nutrición",
         downloadTitle: "Descarga directa (APK v1.1.1) mientras llega a la Play Store",
-        webPageBtn: "🌐 Web de usuarios",
+        webPageBtn: "🌐 Web Relevo Alimentación",
         gymBtn: "🏋️ Relevo Gym",
       },
       shots: {
@@ -529,7 +529,7 @@ export const translations: Record<Lang, Dict> = {
         pills: ["🥗 41+ Foods", "⚖️ Mifflin-St Jeor", "💧 7-Day Hydration", "🍱 Saved Combos", "🧠 Kronno Menu", "🎟️ Unified Pass"],
         downloadBtn: "📲 Download Relevo Nutrición",
         downloadTitle: "Direct APK download (v1.1.1) before Google Play release",
-        webPageBtn: "🌐 User Landing Page",
+        webPageBtn: "🌐 Relevo Alimentación Site",
         gymBtn: "🏋️ Relevo Gym",
       },
       shots: {
