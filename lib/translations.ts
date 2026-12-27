@@ -246,7 +246,7 @@ export const translations: Record<Lang, Dict> = {
         downloadBtn: "📲 Descargar Relevo Nutrición",
         downloadTitle: "Descarga directa (APK v1.1.1) mientras llega a la Play Store",
         webPageBtn: "🌐 Web de usuarios",
-        gymBtn: "🏋️ Stack Relevo Gym",
+        gymBtn: "🏋️ Relevo Gym",
       },
       shots: {
         caption: "Capturas reales de Relevo Nutrición, generadas en un test de Flutter.",
@@ -530,7 +530,7 @@ export const translations: Record<Lang, Dict> = {
         downloadBtn: "📲 Download Relevo Nutrición",
         downloadTitle: "Direct APK download (v1.1.1) before Google Play release",
         webPageBtn: "🌐 User Landing Page",
-        gymBtn: "🏋️ Relevo Gym Stack",
+        gymBtn: "🏋️ Relevo Gym",
       },
       shots: {
         caption: "Real screenshots of Relevo Nutrición, generated in a Flutter test.",
