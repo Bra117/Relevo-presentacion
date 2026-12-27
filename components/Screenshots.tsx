@@ -12,6 +12,9 @@ const FILES = [
   "07-liga",
   "04-progreso",
   "13-manual-musculos",
+  "19-nutricion-hoy",
+  "20-nutricion-alimentos",
+  "21-nutricion-kronno",
 ];
 
 export default function Screenshots() {

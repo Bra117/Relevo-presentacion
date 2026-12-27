@@ -58,7 +58,19 @@ export const translations: Record<Lang, Dict> = {
     },
     shots: {
       caption: "Capturas reales de la app, generadas en un test de Flutter.",
-      items: ["Hoy", "Serie de tanteo", "Resumen y puntos", "Grupo en vivo", "Mi equipo", "Liga", "Progreso y tu año", "Los músculos"],
+      items: [
+        "Hoy",
+        "Serie de tanteo",
+        "Resumen y puntos",
+        "Grupo en vivo",
+        "Mi equipo",
+        "Liga",
+        "Progreso y tu año",
+        "Los músculos",
+        "Nutrición · Hoy",
+        "Nutrición · Alimentos",
+        "Nutrición · Kronno",
+      ],
     },
     demo: {
       title: "Prueba el motor de progresión",
@@ -209,7 +221,19 @@ export const translations: Record<Lang, Dict> = {
     },
     shots: {
       caption: "Real screenshots of the app, generated in a Flutter test.",
-      items: ["Today", "Test set", "Summary and points", "Live group", "My team", "League", "Progress and your year", "The muscles"],
+      items: [
+        "Today",
+        "Test set",
+        "Summary and points",
+        "Live group",
+        "My team",
+        "League",
+        "Progress and your year",
+        "The muscles",
+        "Nutrition · Today",
+        "Nutrition · Foods",
+        "Nutrition · Kronno",
+      ],
     },
     demo: {
       title: "Try the progression engine",
