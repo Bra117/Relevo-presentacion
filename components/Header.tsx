@@ -8,8 +8,8 @@ export default function Header() {
     <header className="nav">
       <div className="brand">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/icon.png" alt="Relevo" />
-        Relevo
+        <img src="/icon.png" alt="Relevo Gym" />
+        Relevo Gym
       </div>
       <span className="badge">{t.nav.badge}</span>
     </header>

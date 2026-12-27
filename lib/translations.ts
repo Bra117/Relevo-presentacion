@@ -18,6 +18,7 @@ type Dict = {
     storeSoon: string;
     storeTitle: string;
     webPageBtn: string;
+    nutricionBtn: string;
   };
   shots: { caption: string; items: string[] };
   demo: {
@@ -39,20 +40,21 @@ type Dict = {
 
 export const translations: Record<Lang, Dict> = {
   es: {
-    nav: { badge: "Beta · v0.58" },
+    nav: { badge: "Beta · v0.58.6" },
     hero: {
       titleLine1: "Entrena con tus amigos,",
       titleLine2: "compite contra ti mismo.",
-      lead: "App de entrenamiento de fuerza offline-first: sesiones en vivo en el mismo gimnasio o en distintos, modo En casa, comunidad abierta con ranking verificable por vídeo, motor de progresión y un coach basado en 60 estudios.",
-      pills: ["👥 Entreno en vivo", "🏆 Comunidad y Ranking", "🏠 Modo En casa", "📈 Motor de progresión", "🧠 Coach Kronno", "📴 Sin internet"],
+      lead: "Ecosistema fitness offline-first: Relevo Gym (sesiones en vivo, modo En casa, comunidad y ranking verificable por vídeo, 6 modelos de progresión) conectado a Relevo Nutrición (comidas, agua y macros ajustados por entreno y sueño).",
+      pills: ["👥 Entreno en vivo", "🥗 Relevo Nutrición", "🏆 Comunidad y Ranking", "🏠 Modo En casa", "🧠 Campana Kronno", "📴 Sin internet"],
       langPill: "🌐 ES / EN",
-      downloadBtn: "📲 Descargar la app",
+      downloadBtn: "📲 Descargar Relevo Gym",
       downloadTag: "ANDROID",
       downloadTitle: "Descarga directa (APK) mientras llega a la Play Store",
       storeSmall: "Disponible en",
       storeSoon: "PRÓXIMAMENTE",
       storeTitle: "Pronto estará publicada en Google Play",
-      webPageBtn: "🌐 Página Web",
+      webPageBtn: "🌐 Web Relevo Gym",
+      nutricionBtn: "🥗 Relevo Nutrición",
     },
     shots: {
       caption: "Capturas reales de la app, generadas en un test de Flutter.",
@@ -107,8 +109,18 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🧠",
-          title: "Kronno y su campana de avisos",
-          desc: "Todas las sugerencias (rutina, sueño, series y semana) llegan a una campana con contador de no leídas (marcas como leída y sale de ahí), con 60 estudios citados sin saturar las pantallas.",
+          title: "Campana Kronno con filtros",
+          desc: "Las alertas de estancamiento, consejos de rutina, sueño y series llegan a una campana con filtros (Todas, Alertas, Rutina, Sueño, Ejercicios) y 60 estudios citados sin saturar las pantallas.",
+        },
+        {
+          icon: "🥗",
+          title: "Relevo Nutrición (v1.1.1)",
+          desc: "App hermana conectada a tu cuenta: ajusta calorías según tu entreno y sueño, ofrece calculadora de metas, 41+ alimentos Latam (USDA/INCAP), agua, combos e ideas de menú Kronno.",
+        },
+        {
+          icon: "🎟️",
+          title: "AdMob discreto y Pase único",
+          desc: "Hoy y Entreno permanecen 100 % libres de anuncios; incluye banners discretos, vídeo recompensado (24 h) y Pase único sin publicidad en ambas apps.",
         },
         {
           icon: "🌙",
@@ -160,12 +172,12 @@ export const translations: Record<Lang, Dict> = {
           ],
         },
         {
-          title: "Backend",
-          desc: "API REST, medios, comunidad y tiempo real.",
+          title: "Backend y Ecosistema",
+          desc: "API REST, medios, nutrición, comunidad y tiempo real.",
           points: [
-            "Node.js, TypeScript y Express con cuentas JWT",
-            "Socket.IO para en vivo; subida validada de fotos/vídeos",
-            "PostgreSQL y verificación doble (Gym en app + Global en /panel)",
+            "Node.js, TypeScript y Express con cuentas JWT compartidas",
+            "Socket.IO para en vivo; puente de entrenamiento y nutrición (/api/ecosistema/*)",
+            "PostgreSQL, verificación doble (/panel) y control centralizado de anuncios/licencias",
           ],
         },
       ],
@@ -179,20 +191,21 @@ export const translations: Record<Lang, Dict> = {
     },
   },
   en: {
-    nav: { badge: "Beta · v0.58" },
+    nav: { badge: "Beta · v0.58.6" },
     hero: {
       titleLine1: "Train with your friends,",
       titleLine2: "compete against yourself.",
-      lead: "An offline-first strength-training app: live group workouts across gyms, Home bodyweight mode, open community rooms with video-verified leaderboards, automatic weight progression and a 60-study coach.",
-      pills: ["👥 Live workouts", "🏆 Community & Rankings", "🏠 Home mode", "📈 Progression engine", "🧠 Coach Kronno", "📴 Works offline"],
+      lead: "Offline-first fitness ecosystem: Relevo Gym (live workouts, Home mode, video-verified rankings, 6 progression models) paired with Relevo Nutrición (meals, hydration & macros synced with training and sleep).",
+      pills: ["👥 Live workouts", "🥗 Relevo Nutrición", "🏆 Community & Rankings", "🏠 Home mode", "🧠 Kronno Bell", "📴 Works offline"],
       langPill: "🌐 ES / EN",
-      downloadBtn: "📲 Download the app",
+      downloadBtn: "📲 Download Relevo Gym",
       downloadTag: "ANDROID",
       downloadTitle: "Direct download (APK) until it reaches the Play Store",
       storeSmall: "Get it on",
       storeSoon: "COMING SOON",
       storeTitle: "Coming soon to Google Play",
-      webPageBtn: "🌐 Website",
+      webPageBtn: "🌐 Relevo Gym Site",
+      nutricionBtn: "🥗 Relevo Nutrición",
     },
     shots: {
       caption: "Real screenshots of the app, generated in a Flutter test.",
@@ -246,8 +259,18 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🧠",
-          title: "Kronno & Notification Bell",
-          desc: "All coaching insights (routine, sleep, sets and weekly review) collect in a bell inbox with an unread counter and undo support, backed by 60 cited studies without cluttering screens.",
+          title: "Kronno Bell with Filters",
+          desc: "Stagnation alerts, routine feedback, sleep insights and set reviews flow into a filterable bell inbox (All, Alerts, Routine, Sleep, Exercises), backed by 60 cited studies.",
+        },
+        {
+          icon: "🥗",
+          title: "Relevo Nutrición (v1.1.1)",
+          desc: "Companion app synced to your account: adjusts calories by workout & sleep, includes macro calculator, 41+ Latam/USDA foods (INCAP/USDA), hydration, combos & Kronno menu ideas.",
+        },
+        {
+          icon: "🎟️",
+          title: "AdMob & Unified Ad-Free Pass",
+          desc: "Today and Workout stay 100% ad-free; non-intrusive banners, 24h rewarded unlock and a single Ad-Free Pass across both apps.",
         },
         {
           icon: "🌙",
@@ -299,12 +322,12 @@ export const translations: Record<Lang, Dict> = {
           ],
         },
         {
-          title: "Backend",
-          desc: "REST API, media, community and real time.",
+          title: "Backend & Ecosystem",
+          desc: "REST API, media, nutrition, community and real time.",
           points: [
-            "Node.js, TypeScript and Express with JWT accounts",
-            "Socket.IO for live sessions; magic-byte media uploads",
-            "PostgreSQL plus dual-tier verification (Gym in app + Global in /panel)",
+            "Node.js, TypeScript and Express with shared JWT accounts",
+            "Socket.IO for live sessions; training-nutrition bridge (/api/ecosistema/*)",
+            "PostgreSQL, dual-tier verification (/panel) and centralized license/ad control",
           ],
         },
       ],

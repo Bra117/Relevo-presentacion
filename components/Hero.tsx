@@ -45,6 +45,17 @@ export default function Hero() {
         <a className="try-web-btn" href="https://webtrader.trade/relevo/" target="_blank" rel="noopener">
           {t.hero.webPageBtn}
         </a>
+        <a
+          className="try-web-btn"
+          href="https://webtrader.trade/relevo/nutricion/"
+          target="_blank"
+          rel="noopener"
+          style={{ borderColor: "rgba(47, 212, 107, 0.45)", color: "#2fd46b" }}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/nutricion-icon.png" alt="" width={18} height={18} style={{ borderRadius: 5 }} />
+          {t.hero.nutricionBtn}
+        </a>
       </div>
     </section>
   );

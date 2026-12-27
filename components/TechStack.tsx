@@ -6,6 +6,7 @@ const TECHS = [
   "Workmanager",
   "speech_to_text",
   "fl_chart",
+  "Google AdMob",
   "Node.js",
   "TypeScript",
   "Express",

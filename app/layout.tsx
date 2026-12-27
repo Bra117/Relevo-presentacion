@@ -3,10 +3,10 @@ import { LanguageProvider } from "@/lib/LanguageContext";
 import "./globals.css";
 
 const description =
-  "App de entrenamiento de fuerza para grupos: entreno en vivo, motor de progresión, un coach que cita estudios, competencia justa y modo sin conexión. Flutter, Node.js/TypeScript y PostgreSQL.";
+  "Ecosistema Relevo Gym & Relevo Nutrición: entreno de fuerza en vivo, progresión, campana Kronno con 60 estudios, comunidad y diario nutricional conectado (USDA/INCAP). Flutter, Node.js/TypeScript y PostgreSQL.";
 
 export const metadata: Metadata = {
-  title: "Relevo — Entrenamiento de fuerza en grupo",
+  title: "Relevo Gym & Nutrición — Fuerza y nutrición conectados",
   description,
   alternates: {
     canonical: "https://relevo.webtrader.trade/",
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://relevo.webtrader.trade/",
-    title: "Relevo — Entrenamiento de fuerza en grupo",
+    title: "Relevo Gym & Nutrición — Fuerza y nutrición conectados",
     description,
     images: ["https://relevo.webtrader.trade/icon.png"],
     locale: "es_ES",
   },
   twitter: {
     card: "summary",
-    title: "Relevo — Entrenamiento de fuerza en grupo",
+    title: "Relevo Gym & Nutrición — Fuerza y nutrición conectados",
     description:
-      "App de entrenamiento de fuerza para grupos: entreno en vivo, motor de progresión y competencia justa.",
+      "Ecosistema de entrenamiento en grupo y diario nutricional conectado con Kronno.",
     images: ["https://relevo.webtrader.trade/icon.png"],
   },
 };
