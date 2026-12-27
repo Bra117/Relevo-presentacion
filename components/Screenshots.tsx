@@ -22,7 +22,7 @@ type ScreenshotsProps = {
   files?: string[];
   labels?: string[];
   caption?: string;
-  columns?: 3 | 6;
+  columns?: 3 | 4 | 6;
 };
 
 export default function Screenshots({
@@ -33,9 +33,10 @@ export default function Screenshots({
 }: ScreenshotsProps) {
   const t = useT();
   const items = labels ?? t.shots.items;
+  const gridCls = columns === 3 ? "shots shots-3" : columns === 4 ? "shots shots-4" : "shots";
   return (
     <>
-      <div className={columns === 3 ? "shots shots-3" : "shots"}>
+      <div className={gridCls}>
         {files.map((f, i) => (
           <Reveal key={f} delay={i * 0.05}>
             <figure>

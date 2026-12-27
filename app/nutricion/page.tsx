@@ -10,7 +10,7 @@ import Architecture from "@/components/Architecture";
 import TechStack from "@/components/TechStack";
 import { useLanguage, useT } from "@/lib/LanguageContext";
 
-const NUTRICION_FILES = ["19-nutricion-hoy", "20-nutricion-alimentos", "21-nutricion-kronno"];
+const NUTRICION_FILES = ["19-nutricion-hoy", "22-nutricion-plan", "20-nutricion-alimentos", "21-nutricion-kronno"];
 
 const NUTRICION_TECHS = [
   "Flutter",
@@ -101,7 +101,7 @@ export default function NutricionPage() {
           files={NUTRICION_FILES}
           labels={n.shots.items}
           caption={n.shots.caption}
-          columns={3}
+          columns={4}
         />
 
         <NutricionDemo />

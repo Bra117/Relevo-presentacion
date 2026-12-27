@@ -479,6 +479,11 @@ footer a:hover {
   justify-content: center;
   gap: 20px;
 }
+.shots.shots-4 {
+  grid-template-columns: repeat(4, minmax(0, 230px));
+  justify-content: center;
+  gap: 18px;
+}
 .seg-row {
   display: flex;
   flex-wrap: wrap;
@@ -530,8 +535,9 @@ footer a:hover {
     grid-template-columns: 1fr;
   }
   .shots,
-  .shots.shots-3 {
-    grid-template-columns: repeat(3, 1fr);
+  .shots.shots-3,
+  .shots.shots-4 {
+    grid-template-columns: repeat(2, 1fr);
   }
   .prog-row,
   .macro-grid {

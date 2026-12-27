@@ -74,7 +74,7 @@ type Dict = {
 
 export const translations: Record<Lang, Dict> = {
   es: {
-    nav: { badge: "Beta · v0.58.6" },
+    nav: { badge: "Beta · v0.58.7" },
     hero: {
       titleLine1: "Entrena con tus amigos,",
       titleLine2: "compite contra ti mismo.",
@@ -161,8 +161,8 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🥗",
-          title: "Relevo Nutrición (v1.2.0)",
-          desc: "App hermana conectada a tu cuenta: ajusta calorías según tu entreno y sueño, ofrece calculadora de metas, 41+ alimentos Latam (USDA/INCAP), agua, combos e ideas de menú Kronno.",
+          title: "Relevo Nutrición (v1.3.0)",
+          desc: "App hermana conectada en ambos sentidos: ajusta macros por entreno, incluye Plan diario estilo Fitia + Lista de compras semanal, registro directo, nube de agua/combos y avisos de recuperación en Relevo Gym.",
         },
         {
           icon: "🎟️",
@@ -237,20 +237,20 @@ export const translations: Record<Lang, Dict> = {
       code: "🐙 Ver README en GitHub →",
     },
     nutricion: {
-      nav: { badge: "Nuevo · v1.2.0" },
+      nav: { badge: "Nuevo · v1.3.0" },
       hero: {
         titleLine1: "Come según entrenas,",
         titleLine2: "sin adivinar tus macros.",
-        lead: "Compañera nutricional offline-first conectada a tu cuenta de Relevo Gym: ajusta calorías y carbohidratos según tu sesión y descanso, con calculadora metabólica (Mifflin-St Jeor), 41+ alimentos Latam/USDA (INN/INCAP) y menús de Kronno.",
-        pills: ["🥗 41+ Alimentos", "⚖️ Mifflin-St Jeor", "💧 Agua 7 días", "🍱 Combos rápidos", "🧠 Menú Kronno", "🎟️ Pase único"],
+        lead: "Compañera nutricional offline-first conectada en ambos sentidos con Relevo Gym: Plan diario automático estilo Fitia con Lista de compras semanal, calculadora Mifflin-St Jeor, 41+ alimentos Latam/USDA (INN/INCAP) y avisos bidireccionales.",
+        pills: ["✨ Plan estilo Fitia", "🛒 Lista de compras", "🥗 41+ Alimentos", "⚖️ Mifflin-St Jeor", "💧 Nube + Agua", "🔔 Recordatorio 8 PM"],
         downloadBtn: "📲 Descargar Relevo Nutrición",
-        downloadTitle: "Descarga directa (APK v1.2.0) mientras llega a la Play Store",
+        downloadTitle: "Descarga directa (APK v1.3.0) mientras llega a la Play Store",
         webPageBtn: "🌐 Web Relevo Alimentación",
         gymBtn: "🏋️ Relevo Gym",
       },
       shots: {
         caption: "Capturas reales de Relevo Nutrición, generadas en un test de Flutter.",
-        items: ["Hoy · Macros y agua", "Catálogo Latam / USDA", "Kronno · Ideas y entreno"],
+        items: ["Hoy · Macros y agua", "Plan · Menú y compras", "Catálogo Latam / USDA", "Kronno · Nube y avisos"],
       },
       demo: {
         title: "Prueba el motor nutricional",
@@ -359,7 +359,7 @@ export const translations: Record<Lang, Dict> = {
     },
   },
   en: {
-    nav: { badge: "Beta · v0.58.6" },
+    nav: { badge: "Beta · v0.58.7" },
     hero: {
       titleLine1: "Train with your friends,",
       titleLine2: "compete against yourself.",
@@ -445,8 +445,8 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🥗",
-          title: "Relevo Nutrición (v1.2.0)",
-          desc: "Companion app synced to your account: adjusts calories by workout & sleep, includes macro calculator, 41+ Latam/USDA foods (INCAP/USDA), hydration, combos & Kronno menu ideas.",
+          title: "Relevo Nutrición (v1.3.0)",
+          desc: "Bidirectional companion app: adapts macros to workouts, includes a Fitia-style daily Meal Plan + weekly shopping list, direct signup, cloud sync for water/combos and recovery alerts inside Relevo Gym.",
         },
         {
           icon: "🎟️",
@@ -521,20 +521,20 @@ export const translations: Record<Lang, Dict> = {
       code: "🐙 View README on GitHub →",
     },
     nutricion: {
-      nav: { badge: "New · v1.2.0" },
+      nav: { badge: "New · v1.3.0" },
       hero: {
         titleLine1: "Eat for how you train,",
         titleLine2: "no macro guesswork.",
-        lead: "Offline-first nutrition companion connected to your Relevo Gym account: adapts calories and carbs to your session & rest, featuring a Mifflin-St Jeor calculator, 41+ Latam/USDA foods (INN/INCAP) and Kronno meal ideas.",
-        pills: ["🥗 41+ Foods", "⚖️ Mifflin-St Jeor", "💧 7-Day Hydration", "🍱 Saved Combos", "🧠 Kronno Menu", "🎟️ Unified Pass"],
+        lead: "Offline-first nutrition companion bidirectionally synced with Relevo Gym: Fitia-style automatic daily meal plan & weekly shopping list, Mifflin-St Jeor calculator, 41+ Latam/USDA foods (INN/INCAP) and recovery alerts.",
+        pills: ["✨ Fitia-Style Plan", "🛒 Shopping List", "🥗 41+ Foods", "⚖️ Mifflin-St Jeor", "💧 Cloud + Water", "🔔 8 PM Reminder"],
         downloadBtn: "📲 Download Relevo Nutrición",
-        downloadTitle: "Direct APK download (v1.2.0) before Google Play release",
+        downloadTitle: "Direct APK download (v1.3.0) before Google Play release",
         webPageBtn: "🌐 Relevo Alimentación Site",
         gymBtn: "🏋️ Relevo Gym",
       },
       shots: {
         caption: "Real screenshots of Relevo Nutrición, generated in a Flutter test.",
-        items: ["Today · Macros & water", "Latam / USDA catalog", "Kronno · Ideas & workout"],
+        items: ["Today · Macros & water", "Plan · Meals & shopping", "Latam / USDA catalog", "Kronno · Cloud & alerts"],
       },
       demo: {
         title: "Try the nutrition engine",
