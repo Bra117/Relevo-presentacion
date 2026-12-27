@@ -74,7 +74,7 @@ type Dict = {
 
 export const translations: Record<Lang, Dict> = {
   es: {
-    nav: { badge: "Beta · v0.58.7" },
+    nav: { badge: "Beta · v0.58.8" },
     hero: {
       titleLine1: "Entrena con tus amigos,",
       titleLine2: "compite contra ti mismo.",
@@ -161,8 +161,8 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🥗",
-          title: "Relevo Nutrición (v1.3.0)",
-          desc: "App hermana conectada en ambos sentidos: ajusta macros por entreno, incluye Plan diario estilo Fitia + Lista de compras semanal, registro directo, nube de agua/combos y avisos de recuperación en Relevo Gym.",
+          title: "Relevo Nutrición (v1.4.0)",
+          desc: "App hermana conectada en ambos sentidos: Plan diario estilo Fitia con ciclado de carbohidratos, voz, escáner OpenFoodFacts, tendencia peso vs. calorías, widget Android y combos compartidos en Comunidad.",
         },
         {
           icon: "🎟️",
@@ -237,14 +237,14 @@ export const translations: Record<Lang, Dict> = {
       code: "🐙 Ver README en GitHub →",
     },
     nutricion: {
-      nav: { badge: "Nuevo · v1.3.0" },
+      nav: { badge: "Nuevo · v1.4.0" },
       hero: {
         titleLine1: "Come según entrenas,",
         titleLine2: "sin adivinar tus macros.",
-        lead: "Compañera nutricional offline-first conectada en ambos sentidos con Relevo Gym: Plan diario automático estilo Fitia con Lista de compras semanal, calculadora Mifflin-St Jeor, 41+ alimentos Latam/USDA (INN/INCAP) y avisos bidireccionales.",
-        pills: ["✨ Plan estilo Fitia", "🛒 Lista de compras", "🥗 41+ Alimentos", "⚖️ Mifflin-St Jeor", "💧 Nube + Agua", "🔔 Recordatorio 8 PM"],
+        lead: "Compañera nutricional offline-first conectada en ambos sentidos con Relevo Gym: registro por voz, escáner OpenFoodFacts, Plan estilo Fitia con ciclado de carbohidratos, tendencia peso vs. calorías, widget Android y combos en Comunidad.",
+        pills: ["🎙️ Registro por voz", "📷 Escáner barras", "✨ Plan + Ciclado", "📈 Peso vs. kcal", "🧩 Widget Android", "🤝 Combos Comunidad"],
         downloadBtn: "📲 Descargar Relevo Nutrición",
-        downloadTitle: "Descarga directa (APK v1.3.0) mientras llega a la Play Store",
+        downloadTitle: "Descarga directa (APK v1.4.0) mientras llega a la Play Store",
         webPageBtn: "🌐 Web Relevo Alimentación",
         gymBtn: "🏋️ Relevo Gym",
       },
@@ -359,7 +359,7 @@ export const translations: Record<Lang, Dict> = {
     },
   },
   en: {
-    nav: { badge: "Beta · v0.58.7" },
+    nav: { badge: "Beta · v0.58.8" },
     hero: {
       titleLine1: "Train with your friends,",
       titleLine2: "compete against yourself.",
@@ -445,8 +445,8 @@ export const translations: Record<Lang, Dict> = {
         },
         {
           icon: "🥗",
-          title: "Relevo Nutrición (v1.3.0)",
-          desc: "Bidirectional companion app: adapts macros to workouts, includes a Fitia-style daily Meal Plan + weekly shopping list, direct signup, cloud sync for water/combos and recovery alerts inside Relevo Gym.",
+          title: "Relevo Nutrición (v1.4.0)",
+          desc: "Bidirectional companion app: Fitia-style meal plan with carb cycling, voice logging, OpenFoodFacts barcode scanner, weight vs. calorie trend chart, Android home widget and shared combos in Community.",
         },
         {
           icon: "🎟️",
@@ -521,14 +521,14 @@ export const translations: Record<Lang, Dict> = {
       code: "🐙 View README on GitHub →",
     },
     nutricion: {
-      nav: { badge: "New · v1.3.0" },
+      nav: { badge: "New · v1.4.0" },
       hero: {
         titleLine1: "Eat for how you train,",
         titleLine2: "no macro guesswork.",
-        lead: "Offline-first nutrition companion bidirectionally synced with Relevo Gym: Fitia-style automatic daily meal plan & weekly shopping list, Mifflin-St Jeor calculator, 41+ Latam/USDA foods (INN/INCAP) and recovery alerts.",
-        pills: ["✨ Fitia-Style Plan", "🛒 Shopping List", "🥗 41+ Foods", "⚖️ Mifflin-St Jeor", "💧 Cloud + Water", "🔔 8 PM Reminder"],
+        lead: "Offline-first nutrition companion bidirectionally synced with Relevo Gym: voice meal logging, OpenFoodFacts barcode scanner, Fitia-style carb-cycling Plan, weight vs. calorie trend, Android widget & shared Community combos.",
+        pills: ["🎙️ Voice Logging", "📷 Barcode Scanner", "✨ Plan + Cycling", "📈 Weight vs. kcal", "🧩 Android Widget", "🤝 Shared Combos"],
         downloadBtn: "📲 Download Relevo Nutrición",
-        downloadTitle: "Direct APK download (v1.3.0) before Google Play release",
+        downloadTitle: "Direct APK download (v1.4.0) before Google Play release",
         webPageBtn: "🌐 Relevo Alimentación Site",
         gymBtn: "🏋️ Relevo Gym",
       },
