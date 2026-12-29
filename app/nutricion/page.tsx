@@ -113,6 +113,27 @@ export default function NutricionPage() {
         <h2 className="section-title">{t.stack.title}</h2>
         <TechStack techs={NUTRICION_TECHS} />
 
+        <section
+          style={{
+            marginTop: 28,
+            padding: "16px 20px",
+            borderRadius: 14,
+            border: "1px solid rgba(255, 180, 67, 0.35)",
+            background: "rgba(255, 180, 67, 0.06)",
+            fontSize: 13.5,
+            lineHeight: 1.55,
+            color: "rgba(255,255,255,0.82)",
+          }}
+        >
+          <strong style={{ color: "#ffb443", display: "block", marginBottom: 4 }}>
+            Aviso informativo y fuentes públicas
+          </strong>
+          Los consejos, tips de pesaje y valores nutricionales mostrados en Relevo Nutrición son únicamente informativos y
+          se basan en fuentes públicas internacionales (USDA FoodData Central / FSIS, OMS/WHO, FAO, FDA, INN/INCAP). No
+          constituyen consejo médico, diagnóstico ni prescripción nutricional. Ante cualquier condición de salud, alergia
+          o malestar, consulta a un médico o nutricionista certificado.
+        </section>
+
         <footer>
           <span>{t.footer.credit}</span>
           <div className="footer-links">
